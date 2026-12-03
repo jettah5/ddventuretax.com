@@ -1,0 +1,12 @@
+{
+  "name": "ddventuretax",
+  "private": true,
+  "description": "Static website for DDventuretax, a UK tax return support business.",
+  "scripts": {
+    "test": "node tests/enquiry.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
